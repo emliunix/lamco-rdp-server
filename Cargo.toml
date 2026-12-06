@@ -127,19 +127,19 @@ x509-parser = "0.18"
 # server waits for the client before closing) and #2478 (the user logon notice).
 # See: docs/analysis/UNIFIED-ARCHITECTURE-RESEARCH-2026-04-05.md
 # -----------------------------------------------------------------------------
-ironrdp-server = { git = "https://github.com/lamco-admin/IronRDP", rev = "7aa4274655ab75fd4ae9ea695c546bfdfe4ed259", default-features = false, features = ["egfx", "helper", "rayon"] }
-ironrdp-pdu = { git = "https://github.com/lamco-admin/IronRDP", rev = "7aa4274655ab75fd4ae9ea695c546bfdfe4ed259" }
-ironrdp-displaycontrol = { git = "https://github.com/lamco-admin/IronRDP", rev = "7aa4274655ab75fd4ae9ea695c546bfdfe4ed259" }
-ironrdp-cliprdr = { git = "https://github.com/lamco-admin/IronRDP", rev = "7aa4274655ab75fd4ae9ea695c546bfdfe4ed259" }
-ironrdp-core = { git = "https://github.com/lamco-admin/IronRDP", rev = "7aa4274655ab75fd4ae9ea695c546bfdfe4ed259" }
-ironrdp-acceptor = { git = "https://github.com/lamco-admin/IronRDP", rev = "7aa4274655ab75fd4ae9ea695c546bfdfe4ed259" }
-ironrdp-tokio = { git = "https://github.com/lamco-admin/IronRDP", rev = "7aa4274655ab75fd4ae9ea695c546bfdfe4ed259" }
-ironrdp-dvc = { git = "https://github.com/lamco-admin/IronRDP", rev = "7aa4274655ab75fd4ae9ea695c546bfdfe4ed259" }
-ironrdp-svc = { git = "https://github.com/lamco-admin/IronRDP", rev = "7aa4274655ab75fd4ae9ea695c546bfdfe4ed259" }
-ironrdp-egfx = { git = "https://github.com/lamco-admin/IronRDP", rev = "7aa4274655ab75fd4ae9ea695c546bfdfe4ed259" }
-ironrdp-graphics = { git = "https://github.com/lamco-admin/IronRDP", rev = "7aa4274655ab75fd4ae9ea695c546bfdfe4ed259" }
-ironrdp-rdpsnd = { git = "https://github.com/lamco-admin/IronRDP", rev = "7aa4274655ab75fd4ae9ea695c546bfdfe4ed259" }
-ironrdp-rdpeai = { git = "https://github.com/lamco-admin/IronRDP", rev = "7aa4274655ab75fd4ae9ea695c546bfdfe4ed259" }
+ironrdp-server = { git = "https://github.com/emliunix/IronRDP", rev = "5fefda0c60da1d75635b4b0bfaf6d8a42982b88c", default-features = false, features = ["egfx", "helper", "rayon"] }
+ironrdp-pdu = { git = "https://github.com/emliunix/IronRDP", rev = "5fefda0c60da1d75635b4b0bfaf6d8a42982b88c" }
+ironrdp-displaycontrol = { git = "https://github.com/emliunix/IronRDP", rev = "5fefda0c60da1d75635b4b0bfaf6d8a42982b88c" }
+ironrdp-cliprdr = { git = "https://github.com/emliunix/IronRDP", rev = "5fefda0c60da1d75635b4b0bfaf6d8a42982b88c" }
+ironrdp-core = { git = "https://github.com/emliunix/IronRDP", rev = "5fefda0c60da1d75635b4b0bfaf6d8a42982b88c" }
+ironrdp-acceptor = { git = "https://github.com/emliunix/IronRDP", rev = "5fefda0c60da1d75635b4b0bfaf6d8a42982b88c" }
+ironrdp-tokio = { git = "https://github.com/emliunix/IronRDP", rev = "5fefda0c60da1d75635b4b0bfaf6d8a42982b88c" }
+ironrdp-dvc = { git = "https://github.com/emliunix/IronRDP", rev = "5fefda0c60da1d75635b4b0bfaf6d8a42982b88c" }
+ironrdp-svc = { git = "https://github.com/emliunix/IronRDP", rev = "5fefda0c60da1d75635b4b0bfaf6d8a42982b88c" }
+ironrdp-egfx = { git = "https://github.com/emliunix/IronRDP", rev = "5fefda0c60da1d75635b4b0bfaf6d8a42982b88c" }
+ironrdp-graphics = { git = "https://github.com/emliunix/IronRDP", rev = "5fefda0c60da1d75635b4b0bfaf6d8a42982b88c" }
+ironrdp-rdpsnd = { git = "https://github.com/emliunix/IronRDP", rev = "5fefda0c60da1d75635b4b0bfaf6d8a42982b88c" }
+ironrdp-rdpeai = { git = "https://github.com/emliunix/IronRDP", rev = "5fefda0c60da1d75635b4b0bfaf6d8a42982b88c" }
 
 # -----------------------------------------------------------------------------
 # Wayland and Portal integration
@@ -214,7 +214,7 @@ tokio-vsock = { version = "0.7", optional = true }
 # WebSocket transport for browser/WASM clients via RDCleanPath. Gated behind
 # the `websocket` Cargo feature.
 tokio-tungstenite = { version = "0.29", optional = true, default-features = false, features = ["handshake"] }
-ironrdp-rdcleanpath = { git = "https://github.com/lamco-admin/IronRDP", rev = "7aa4274655ab75fd4ae9ea695c546bfdfe4ed259", optional = true }
+ironrdp-rdcleanpath = { git = "https://github.com/emliunix/IronRDP", rev = "5fefda0c60da1d75635b4b0bfaf6d8a42982b88c", optional = true }
 
 # -----------------------------------------------------------------------------
 # System and utilities
@@ -521,13 +521,13 @@ zbus = { path = "third_party/zbus" }
 # To hack on IronRDP locally against this server, temporarily swap the
 # `git`/`rev` entries below for `path = "/home/greg/IronRDP/crates/<crate>"`
 # (do NOT commit the path form — it couples the build to the working tree).
-ironrdp-pdu = { git = "https://github.com/lamco-admin/IronRDP", rev = "7aa4274655ab75fd4ae9ea695c546bfdfe4ed259" }
-ironrdp-server = { git = "https://github.com/lamco-admin/IronRDP", rev = "7aa4274655ab75fd4ae9ea695c546bfdfe4ed259" }
-ironrdp-graphics = { git = "https://github.com/lamco-admin/IronRDP", rev = "7aa4274655ab75fd4ae9ea695c546bfdfe4ed259" }
-ironrdp-cliprdr = { git = "https://github.com/lamco-admin/IronRDP", rev = "7aa4274655ab75fd4ae9ea695c546bfdfe4ed259" }
-ironrdp-svc = { git = "https://github.com/lamco-admin/IronRDP", rev = "7aa4274655ab75fd4ae9ea695c546bfdfe4ed259" }
-ironrdp-dvc = { git = "https://github.com/lamco-admin/IronRDP", rev = "7aa4274655ab75fd4ae9ea695c546bfdfe4ed259" }
-ironrdp-core = { git = "https://github.com/lamco-admin/IronRDP", rev = "7aa4274655ab75fd4ae9ea695c546bfdfe4ed259" }
-ironrdp-displaycontrol = { git = "https://github.com/lamco-admin/IronRDP", rev = "7aa4274655ab75fd4ae9ea695c546bfdfe4ed259" }
-ironrdp-egfx = { git = "https://github.com/lamco-admin/IronRDP", rev = "7aa4274655ab75fd4ae9ea695c546bfdfe4ed259" }
-ironrdp-rdpsnd = { git = "https://github.com/lamco-admin/IronRDP", rev = "7aa4274655ab75fd4ae9ea695c546bfdfe4ed259" }
+ironrdp-pdu = { git = "https://github.com/emliunix/IronRDP", rev = "5fefda0c60da1d75635b4b0bfaf6d8a42982b88c" }
+ironrdp-server = { git = "https://github.com/emliunix/IronRDP", rev = "5fefda0c60da1d75635b4b0bfaf6d8a42982b88c" }
+ironrdp-graphics = { git = "https://github.com/emliunix/IronRDP", rev = "5fefda0c60da1d75635b4b0bfaf6d8a42982b88c" }
+ironrdp-cliprdr = { git = "https://github.com/emliunix/IronRDP", rev = "5fefda0c60da1d75635b4b0bfaf6d8a42982b88c" }
+ironrdp-svc = { git = "https://github.com/emliunix/IronRDP", rev = "5fefda0c60da1d75635b4b0bfaf6d8a42982b88c" }
+ironrdp-dvc = { git = "https://github.com/emliunix/IronRDP", rev = "5fefda0c60da1d75635b4b0bfaf6d8a42982b88c" }
+ironrdp-core = { git = "https://github.com/emliunix/IronRDP", rev = "5fefda0c60da1d75635b4b0bfaf6d8a42982b88c" }
+ironrdp-displaycontrol = { git = "https://github.com/emliunix/IronRDP", rev = "5fefda0c60da1d75635b4b0bfaf6d8a42982b88c" }
+ironrdp-egfx = { git = "https://github.com/emliunix/IronRDP", rev = "5fefda0c60da1d75635b4b0bfaf6d8a42982b88c" }
+ironrdp-rdpsnd = { git = "https://github.com/emliunix/IronRDP", rev = "5fefda0c60da1d75635b4b0bfaf6d8a42982b88c" }
