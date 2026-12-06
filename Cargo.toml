@@ -114,7 +114,8 @@ x509-parser = "0.18"
 # predate the pointer-update fix below. Once ironrdp-server is published past it,
 # these entries and the [patch.crates-io] block become plain crates.io versions.
 #
-# IronRDP: lamco-admin/IronRDP at 7aa427465 (branch pin/2026-11-28), which is
+# IronRDP: emliunix/IronRDP at 5fefda0c = lamco-admin pin/2026-11-28 (7aa42746) plus the
+# ResetGraphics-before-DeleteSurface fix, which is
 # Devolutions/IronRDP master 79e763a04 plus five open PRs, each applied from its
 # own merge base: #2452 (no graphics channel for a client that doesn't set
 # RNS_UD_CS_SUPPORT_DYNVC_GFX_PROTOCOL, bug 81), #2465 (an unverifiable

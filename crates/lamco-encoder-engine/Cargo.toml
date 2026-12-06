@@ -28,8 +28,8 @@ tracing = "0.1"
 # Codec bitstreams, not PDUs: ClearCodec tiles and the RemoteFX Progressive
 # coefficient coder. Same pin as the products' IronRDP, so the workspace has one
 # copy of each (the [patch] in the workspace root applies to this crate too).
-ironrdp-graphics = { git = "https://github.com/lamco-admin/IronRDP", rev = "7aa4274655ab75fd4ae9ea695c546bfdfe4ed259" }
-ironrdp-pdu = { git = "https://github.com/lamco-admin/IronRDP", rev = "7aa4274655ab75fd4ae9ea695c546bfdfe4ed259" }
+ironrdp-graphics = { git = "https://github.com/emliunix/IronRDP", rev = "5fefda0c60da1d75635b4b0bfaf6d8a42982b88c" }
+ironrdp-pdu = { git = "https://github.com/emliunix/IronRDP", rev = "5fefda0c60da1d75635b4b0bfaf6d8a42982b88c" }
 
 # Dynamic loading of Cisco's precompiled OpenH264 binary (patent-covered).
 # NEVER use features = ["source"] in shipped builds: zero patent coverage.
